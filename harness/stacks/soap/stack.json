@@ -1,0 +1,10 @@
+{
+  "name": "soap",
+  "description": "Principal SOAP/XML Integration (WSDL contracts, decoupled ports, XXE & resilience)",
+  "category": "integration",
+  "detect": {
+    "package_json_deps": ["soap", "strong-soap", "fast-xml-parser"],
+    "file_globs": ["*.wsdl", "*.xsd"]
+  },
+  "recommends": ["redis"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "node-express",
+  "description": "Senior Node.js + TypeScript + Express (Hexagonal DDD, Zod, Vitest & Supertest)",
+  "category": "backend",
+  "detect": {
+    "files": ["package.json"],
+    "package_json_deps": ["express"]
+  },
+  "recommends": ["postgres", "redis"]
+}

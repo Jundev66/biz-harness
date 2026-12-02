@@ -1,0 +1,10 @@
+{
+  "name": "laravel-php",
+  "description": "Senior Laravel PHP 8.2+ (CodelyTV Hexagonal DDD, CQRS, Object Mothers)",
+  "category": "backend",
+  "detect": {
+    "files": ["composer.json"],
+    "composer_deps": ["laravel/framework"]
+  },
+  "recommends": ["postgres", "redis"]
+}

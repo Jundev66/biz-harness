@@ -1,0 +1,11 @@
+{
+  "name": "postgres",
+  "description": "Principal PostgreSQL (Multi-tenant RLS, indexing, EXPLAIN tuning, pgvector)",
+  "category": "data",
+  "detect": {
+    "package_json_deps": ["pg", "@prisma/client", "postgres"],
+    "compose_images": ["postgres", "pgvector"],
+    "env_patterns": ["postgres://", "postgresql://", "DB_CONNECTION=pgsql"]
+  },
+  "recommends": []
+}

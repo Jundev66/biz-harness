@@ -1,0 +1,11 @@
+{
+  "name": "mysql",
+  "description": "Principal MySQL 8+ (InnoDB composite indexing, deadlock prevention, strict SQL)",
+  "category": "data",
+  "detect": {
+    "package_json_deps": ["mysql2", "mysql"],
+    "compose_images": ["mysql", "mariadb"],
+    "env_patterns": ["mysql://", "DB_CONNECTION=mysql"]
+  },
+  "recommends": []
+}

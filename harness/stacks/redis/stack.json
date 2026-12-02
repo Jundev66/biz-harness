@@ -1,0 +1,11 @@
+{
+  "name": "redis",
+  "description": "Principal Redis (Cache-aside, stampede defense, distributed locks, Streams/BullMQ)",
+  "category": "infra",
+  "detect": {
+    "package_json_deps": ["redis", "ioredis", "bullmq"],
+    "compose_images": ["redis", "valkey"],
+    "env_patterns": ["redis://", "REDIS_HOST="]
+  },
+  "recommends": []
+}

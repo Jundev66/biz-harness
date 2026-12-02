@@ -1,0 +1,7 @@
+{
+  "name": "erp-fiscal",
+  "description": "ERP & Fiscal Domain Pack (Double-entry accounting, invoicing state machines, fiscal compliance)",
+  "category": "domain",
+  "detect": {},
+  "recommends": ["postgres"]
+}

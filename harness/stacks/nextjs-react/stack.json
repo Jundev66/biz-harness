@@ -1,0 +1,10 @@
+{
+  "name": "nextjs-react",
+  "description": "Senior Next.js App Router + React 19 (Modular Vertical Slices, TanStack Query, Zustand, Zod)",
+  "category": "frontend",
+  "detect": {
+    "files": ["package.json"],
+    "package_json_deps": ["next", "react"]
+  },
+  "recommends": []
+}

@@ -1,0 +1,10 @@
+{
+  "name": "angular",
+  "description": "Senior Angular 18+/19+ (Standalone, Signals, OnPush, Modular Repository Pattern)",
+  "category": "frontend",
+  "detect": {
+    "files": ["angular.json", "package.json"],
+    "package_json_deps": ["@angular/core"]
+  },
+  "recommends": []
+}

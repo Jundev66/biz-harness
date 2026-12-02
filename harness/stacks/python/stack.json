@@ -1,0 +1,9 @@
+{
+  "name": "python",
+  "description": "Senior Python 3.12+ (FastAPI/Hexagonal DDD, Pydantic v2, mypy strict, Pytest)",
+  "category": "backend",
+  "detect": {
+    "files": ["pyproject.toml", "requirements.txt"]
+  },
+  "recommends": ["postgres", "redis"]
+}

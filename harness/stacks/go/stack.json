@@ -1,0 +1,9 @@
+{
+  "name": "go",
+  "description": "Senior Go Backend (Hexagonal DDD, table-driven testing, race-safe concurrency)",
+  "category": "backend",
+  "detect": {
+    "files": ["go.mod"]
+  },
+  "recommends": ["postgres", "redis"]
+}
